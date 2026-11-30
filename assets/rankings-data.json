@@ -1,0 +1,523 @@
+{
+  "meta": {
+    "snapshot_date": "2026-11-25",
+    "currency": "CNY",
+    "price_basis": "中国大陆电商约数（京东自营/官方旗舰店优先），2026-11 双十一期间快照",
+    "perf_basis": "基于公开评测的【相对性能指数】，非厂商跑分；基准见各品类 benchmark 字段",
+    "value_formula": "性价比分 = (性能分 / 当前价格) 归一化到本品类最高 = 100",
+    "disclaimer": "性能分与价格均为快照估算，必须按 web-research-protocol.md 联网复核后使用；禁止把此分数当成精确跑分或实时价格输出给用户。",
+    "stale_days": 30
+  },
+  "categories": {
+    "cpu_gaming": {
+      "name": "CPU · 游戏性能",
+      "benchmark": "R5 7500F = 100（1080p/2K 游戏综合，含缓存敏感型网游）",
+      "note": "游戏看单核与 3D 缓存，核心数收益有限；4K 下 CPU 差距会被显卡缩小。",
+      "items": [
+        {
+          "id": "9850x3d",
+          "name": "Ryzen 7 9850X3D",
+          "tier": "旗舰游戏",
+          "perf": 165,
+          "price": 3199.0,
+          "price_date": "2026-11-30",
+          "note": "现役最强 8 核游戏 U，5.6GHz/104MB；价差小则优于 9800X3D"
+        },
+        {
+          "id": "9800x3d",
+          "name": "Ryzen 7 9800X3D",
+          "tier": "旗舰游戏",
+          "perf": 160,
+          "price": 2879.0,
+          "price_date": "2026-11-30",
+          "note": "游戏标杆，96MB L3；注意 BIOS/内存兼容问题"
+        },
+        {
+          "id": "9950x3d2",
+          "name": "Ryzen 9 9950X3D2",
+          "tier": "双缓存旗舰",
+          "perf": 158,
+          "price": 6350,
+          "price_date": "2026-11",
+          "note": "双 CCD 叠缓存，游戏提升有限，主要利好生产力；200W"
+        },
+        {
+          "id": "7800x3d",
+          "name": "Ryzen 7 7800X3D",
+          "tier": "上代游戏神 U",
+          "perf": 150,
+          "price": 2599.0,
+          "price_date": "2026-11-30",
+          "note": "跌到约 1650 时性价比很高"
+        },
+        {
+          "id": "9950x3d",
+          "name": "Ryzen 9 9950X3D",
+          "tier": "旗舰全能",
+          "perf": 156,
+          "price": 3788.0,
+          "price_date": "2026-11-29",
+          "note": "游戏与 9800X3D 基本持平（多数评测差 1-3%，互有胜负）；真正优势在多核生产力，纯游戏多花的钱买不到帧数"
+        },
+        {
+          "id": "265k",
+          "name": "Core Ultra 7 265K/KF",
+          "tier": "中高端混合",
+          "perf": 135,
+          "price": 1869.0,
+          "price_date": "2026-11-30",
+          "note": "官方降价后性价比突出；末代 LGA1851 平台"
+        },
+        {
+          "id": "9700x",
+          "name": "Ryzen 7 9700X",
+          "tier": "中高端非 X3D",
+          "perf": 132,
+          "price": 1500,
+          "price_date": "2026-11",
+          "note": "能效好、散热要求低；无 3D 缓存"
+        },
+        {
+          "id": "14700k",
+          "name": "Core i7-14700K/KF",
+          "tier": "旧平台高端",
+          "perf": 130,
+          "price": 2359.0,
+          "price_date": "2026-11-30",
+          "note": "需 Intel Default Settings + 0x12F BIOS；LGA1700 无升级空间"
+        },
+        {
+          "id": "9600x",
+          "name": "Ryzen 5 9600X",
+          "tier": "主流性价比",
+          "perf": 120,
+          "price": 1269.0,
+          "price_date": "2026-11-30",
+          "note": "主流游戏甜点，AM5 平台"
+        },
+        {
+          "id": "5700x3d",
+          "name": "Ryzen 7 5700X3D",
+          "tier": "老平台升级",
+          "perf": 118,
+          "price": 1599,
+          "price_date": "2026-11",
+          "note": "仅适合 AM4 老机升级，新装机不选"
+        },
+        {
+          "id": "7500f",
+          "name": "Ryzen 5 7500F",
+          "tier": "入门 AM5",
+          "perf": 100,
+          "price": 829.0,
+          "price_date": "2026-11-30",
+          "note": "AM5 门票，预算型首选"
+        }
+      ]
+    },
+    "cpu_prod": {
+      "name": "CPU · 生产力性能",
+      "benchmark": "R5 9600X = 100（渲染/编译/视频导出多核综合）",
+      "note": "生产力看多核与内存带宽；游戏分数高的 X3D 在此不一定划算。",
+      "items": [
+        {
+          "id": "9950x3d2",
+          "name": "Ryzen 9 9950X3D2",
+          "tier": "双缓存旗舰",
+          "perf": 330,
+          "price": 6350,
+          "price_date": "2026-11",
+          "note": "渲染/创作/AI/编译较 9950X3D 提升约 5-10%（厂商口径）；200W"
+        },
+        {
+          "id": "9950x",
+          "name": "Ryzen 9 9950X",
+          "tier": "纯多核性价比",
+          "perf": 315,
+          "price": 3000,
+          "price_date": "2026-11",
+          "note": "16 核无 3D 缓存，纯生产力更便宜"
+        },
+        {
+          "id": "285k",
+          "name": "Core Ultra 9 285K",
+          "tier": "Intel 旗舰",
+          "perf": 290,
+          "price": 3500,
+          "price_date": "2026-11",
+          "note": "特定 Intel 生态/软件优化场景"
+        },
+        {
+          "id": "265k",
+          "name": "Core Ultra 7 265K/KF",
+          "tier": "中高端混合",
+          "perf": 255,
+          "price": 1869.0,
+          "price_date": "2026-11-30",
+          "note": "剪辑/编译同波同剪甜点，降价后性价比高"
+        },
+        {
+          "id": "14700k",
+          "name": "Core i7-14700K/KF",
+          "tier": "旧平台高端",
+          "perf": 250,
+          "price": 2359.0,
+          "price_date": "2026-11-30",
+          "note": "已有 LGA1700 平台或极低价散片才考虑"
+        },
+        {
+          "id": "9700x",
+          "name": "Ryzen 7 9700X",
+          "tier": "中高端非 X3D",
+          "perf": 150,
+          "price": 1500,
+          "price_date": "2026-11",
+          "note": "8 核，轻量创作够用"
+        },
+        {
+          "id": "9600x",
+          "name": "Ryzen 5 9600X",
+          "tier": "主流性价比",
+          "perf": 100,
+          "price": 1269.0,
+          "price_date": "2026-11-30",
+          "note": "入门生产力基准"
+        }
+      ]
+    },
+    "gpu": {
+      "name": "显卡 · 游戏综合性能",
+      "benchmark": "RTX 5070 = 100（2K/4K 光栅化综合，光追/超分另述）",
+      "note": "2026-11 显存涨价，全系普遍高于首发 30-80%；性价比排名对价格极度敏感，务必联网刷新。",
+      "items": [
+        {
+          "id": "5090dv2",
+          "name": "RTX 5090 D v2 24G",
+          "tier": "国内旗舰",
+          "perf": 200,
+          "price": 42999.0,
+          "price_date": "2026-11-29",
+          "note": "国内有保修最强卡；游戏与 5090 D 差<2%；注意 12V-2x6 接口"
+        },
+        {
+          "id": "5080",
+          "name": "RTX 5080 16G",
+          "tier": "4K 高端",
+          "perf": 145,
+          "price": 15999.0,
+          "price_date": "2026-11-30",
+          "note": "溢价接近翻倍，性价比差；此预算更理性选 5070 Ti 或加钱上 5090 D v2"
+        },
+        {
+          "id": "5070ti",
+          "name": "RTX 5070 Ti 16G",
+          "tier": "全能高画质",
+          "perf": 120,
+          "price": 13599.0,
+          "price_date": "2026-11-30",
+          "note": "DLSS/光追/创作全能；12V-2x6"
+        },
+        {
+          "id": "9070xt",
+          "name": "RX 9070 XT 16G",
+          "tier": "光栅性价比",
+          "perf": 118,
+          "price": 7400.0,
+          "price_date": "2026-11-30",
+          "note": "光栅性能接近 5070 Ti，价格低很多；光追弱于 N 卡"
+        },
+        {
+          "id": "9070",
+          "name": "RX 9070 16G",
+          "tier": "2K 高画质",
+          "perf": 100,
+          "price": 5198,
+          "price_date": "2026-11",
+          "note": "2K 高画质甜点，16G 显存"
+        },
+        {
+          "id": "9070gre",
+          "name": "RX 9070 GRE 12G",
+          "tier": "2K 平衡",
+          "perf": 88,
+          "price": 4058,
+          "price_date": "2026-11",
+          "note": "2K 性价比之选，12G 显存"
+        },
+        {
+          "id": "5060ti16",
+          "name": "RTX 5060 Ti 16G",
+          "tier": "CUDA/创作甜点",
+          "perf": 76,
+          "price": 6600.0,
+          "price_date": "2026-11-30",
+          "note": "CUDA/AI/创作生态首选；务必买 16G 版"
+        },
+        {
+          "id": "9060xt16",
+          "name": "RX 9060 XT 16G",
+          "tier": "16G 甜品",
+          "perf": 74,
+          "price": 4299.0,
+          "price_date": "2026-11-25",
+          "note": "16G 大显存甜品，2K 高画质与 AI 入门兼顾；价格波动大"
+        },
+        {
+          "id": "9060xt8",
+          "name": "RX 9060 XT 8G",
+          "tier": "1080p 入门",
+          "perf": 68,
+          "price": 2849.0,
+          "price_date": "2026-11-25",
+          "note": "1080p 性价比；2K 显存吃紧"
+        },
+        {
+          "id": "b580",
+          "name": "Arc B580 12G",
+          "tier": "低价 12G",
+          "perf": 65,
+          "price": 2699,
+          "price_date": "2026-11",
+          "note": "低价 12G，1440p 入门；驱动生态有门槛"
+        },
+        {
+          "id": "5060",
+          "name": "RTX 5060 8G",
+          "tier": "1080p 入门",
+          "perf": 62,
+          "price": 3900,
+          "price_date": "2026-11",
+          "note": "1080p 中高画质；溢价后性价比一般"
+        },
+        {
+          "id": "9050",
+          "name": "RX 9050 8G",
+          "tier": "最低档",
+          "perf": 40,
+          "price": 2100,
+          "price_date": "2026-11",
+          "note": "实测 1080p 仅约 49FPS，弱于 RTX 5050 和老 RX 7600，新手不推荐"
+        }
+      ]
+    },
+    "ssd": {
+      "name": "SSD · 性能",
+      "benchmark": "三星 990 PRO 1TB = 100（顺序读取+随机性能综合）",
+      "note": "按 1TB 容量口径；系统盘优先 TLC+独立缓存/原厂主控。QLC 只建议做仓库盘。",
+      "items": [
+        {
+          "id": "t705",
+          "name": "英睿达 T705 1TB",
+          "tier": "PCIe 5.0 旗舰",
+          "perf": 130,
+          "price": 1400,
+          "price_date": "2026-11-25",
+          "note": "PCIe5.0 旗舰；2026-11 未获直接报价，按 TiPro9000 1TB 约999 + 旗舰溢价类比，需实时核价",
+          "price_confidence": "estimated"
+        },
+        {
+          "id": "990pro",
+          "name": "三星 990 PRO 1TB",
+          "tier": "PCIe 4.0 旗舰",
+          "perf": 100,
+          "price": 1600,
+          "price_date": "2026-11-25",
+          "note": "综合性能标杆；11-21 实查 1599~1650，月涨幅约28%"
+        },
+        {
+          "id": "sn850x",
+          "name": "西数 SN850X 1TB",
+          "tier": "PCIe 4.0 旗舰",
+          "perf": 98,
+          "price": 1600,
+          "price_date": "2026-11-25",
+          "note": "游戏加载优秀；官方店约1997/第三方约1499，取中间值，需实时核价"
+        },
+        {
+          "id": "tiplus7100",
+          "name": "致态 TiPlus7100 1TB",
+          "tier": "主流 TLC",
+          "perf": 92,
+          "price": 1100.0,
+          "price_date": "2026-11-25",
+          "note": "国产 TLC HMB；11-20 约1000~1100（自营曾缺货）"
+        },
+        {
+          "id": "sd10",
+          "name": "铠侠 SD10 1TB",
+          "tier": "入门 TLC",
+          "perf": 70,
+          "price": 1198,
+          "price_date": "2026-11-25",
+          "note": "原厂 TLC 稳定省心；官方旗舰店 1TB 约1198"
+        },
+        {
+          "id": "exceria_g2",
+          "name": "铠侠 EXCERIA G2 1TB",
+          "tier": "入门 TLC",
+          "perf": 65,
+          "price": 950,
+          "price_date": "2026-11-25",
+          "note": "入门原厂盘；2026-11 未获直接报价，按宏碁 GM7/铠侠 SD10 类比，需实时核价",
+          "price_confidence": "estimated"
+        }
+      ]
+    },
+    "ram": {
+      "name": "内存 · 性能",
+      "benchmark": "DDR5-6000 CL30 32G 套装 = 100（频率/时序综合）",
+      "note": "按 32G（2×16）套装口径；高频需开 EXPO/XMP，4 根插满往往降频。",
+      "items": [
+        {
+          "id": "ddr5_8000",
+          "name": "DDR5-8000 CL38 32G",
+          "tier": "超频旗舰",
+          "perf": 125,
+          "price": 6000,
+          "price_date": "2026-11-25",
+          "note": "极限频率；未获直接报价，按同期高端条类比，需实时核价",
+          "price_confidence": "estimated"
+        },
+        {
+          "id": "ddr5_6400",
+          "name": "DDR5-6400 CL32 32G",
+          "tier": "中高端",
+          "perf": 108,
+          "price": 4300,
+          "price_date": "2026-11-25",
+          "note": "Intel 平台高频；2026-11 涨价周期，需实时核价"
+        },
+        {
+          "id": "ddr5_6000cl30",
+          "name": "DDR5-6000 CL30 32G",
+          "tier": "主流甜点",
+          "perf": 100,
+          "price": 4198.0,
+          "price_date": "2026-11-29",
+          "note": "AM5 甜点；奔跑者灵跃/梵想 A-die 32G 约3499，需实时核价"
+        },
+        {
+          "id": "ddr5_6000cl36",
+          "name": "DDR5-6000 CL36 32G",
+          "tier": "主流性价比",
+          "perf": 88,
+          "price": 3200.0,
+          "price_date": "2026-11-25",
+          "note": "预算型 32G；七彩虹战斧约2499、宏碁C36约3199，需实时核价"
+        },
+        {
+          "id": "ddr4_3200",
+          "name": "DDR4-3200 16G",
+          "tier": "老平台",
+          "perf": 45,
+          "price": 200,
+          "price_date": "2026-11-25",
+          "note": "仅老平台升级；2026-11 未获可靠报价，需实时核价",
+          "price_confidence": "estimated"
+        }
+      ]
+    },
+    "cooler": {
+      "name": "散热器 · 解热能力",
+      "benchmark": "双塔风冷（利民 PA120 级）= 100（CPU 解热能力）",
+      "note": "按解热能力；高端 X3D/旗舰 i9 需更高规格。噪音与机箱限高另需核对。",
+      "items": [
+        {
+          "id": "aio360",
+          "name": "360 一体式水冷",
+          "tier": "旗舰解热",
+          "perf": 135,
+          "price": 400,
+          "price_date": "2026-11",
+          "note": "旗舰/i9、ITX 或追求静音；注意冷排与机箱兼容"
+        },
+        {
+          "id": "nhd15",
+          "name": "猫头鹰 NH-D15",
+          "tier": "旗舰风冷",
+          "perf": 105,
+          "price": 400,
+          "price_date": "2026-11",
+          "note": "风冷标杆，静音好，体积巨大需查限高"
+        },
+        {
+          "id": "pa120",
+          "name": "利民 PA120 双塔风冷",
+          "tier": "主流甜点",
+          "perf": 100,
+          "price": 130,
+          "price_date": "2026-11",
+          "note": "压主流/中高端 CPU 性价比极高"
+        },
+        {
+          "id": "aio240",
+          "name": "240 一体式水冷",
+          "tier": "中端水冷",
+          "perf": 110,
+          "price": 250,
+          "price_date": "2026-11",
+          "note": "中端解热+外观；性能未必强于高端风冷"
+        },
+        {
+          "id": "ax120",
+          "name": "利民 AX120 单塔风冷",
+          "tier": "入门",
+          "perf": 65,
+          "price": 65,
+          "price_date": "2026-11",
+          "note": "65W 级 CPU 够用，压不住高端 U"
+        }
+      ]
+    }
+  },
+  "qualitative": {
+    "note": "电源与主板不适合纯性能/性价比数字排名（易误导买低价劣质件），改用分档推荐表，理由见下。",
+    "psu": {
+      "title": "电源 · 品质分档（非性价比榜）",
+      "why_no_value_rank": "电源用性价比排名会鼓励新手买低价虚标产品，一旦过载可带走整机。只看额定功率、+12V 输出、ATX 3.1/12V-2x6 与具体系列口碑。",
+      "tiers": [
+        {
+          "tier": "高端/旗舰",
+          "series": "海韵 FOCUS GX / PRIME TX、振华 LEADEX III、海盗船 RMx/HXi、华硕 ROG",
+          "use": "旗舰平台、高功耗显卡（5090/5080）"
+        },
+        {
+          "tier": "中端主流",
+          "series": "振华 COOL GX、长城 G5 金牌、航嘉 WD 系列、酷冷 GX、微星 MPG A-G",
+          "use": "主流装机首选，850W 内"
+        },
+        {
+          "tier": "入门谨慎",
+          "series": "杂牌高瓦数、无 80Plus 或虚标认证产品",
+          "use": "新手避开"
+        }
+      ]
+    },
+    "motherboard": {
+      "title": "主板 · 分档推荐（非性价比榜）",
+      "why_no_value_rank": "主板价值在供电、扩展与稳定性，型号差异需结合 CPU 代际与板型，单一名次会掩盖兼容性问题。",
+      "tiers": [
+        {
+          "tier": "AMD 甜点",
+          "series": "B650 / B850（6-8 相核心供电、有装甲）",
+          "use": "R5/R7 主流装机"
+        },
+        {
+          "tier": "AMD 旗舰",
+          "series": "X870 / X870E",
+          "use": "R9/多 NVMe 工作站，非必要不上"
+        },
+        {
+          "tier": "Intel 主流",
+          "series": "B860（LGA1851）/ B760（LGA1700，注意 DDR4/DDR5 版本）",
+          "use": "非 K 处理器"
+        },
+        {
+          "tier": "Intel 超频",
+          "series": "Z890 / Z790",
+          "use": "K 系列超频，不超频别买"
+        }
+      ]
+    }
+  }
+}

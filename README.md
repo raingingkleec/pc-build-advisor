@@ -1,0 +1,77 @@
+# 装机顾问 · PC Build Advisor
+
+一个给 AI 助手用的装机顾问技能：把"说不清自己要什么"的新手，变成一份**可执行、可追溯、带理由**的台式机配置单。
+
+面向中国大陆市场，默认全新配件（低预算时附二手替代方案作对比）。技能会先用大白话采集需求，联网核对型号价格与已知问题，参考内置的性能榜 / 性价比榜做候选排序，并对每个推荐写清「优势 + 适用场景 + 为什么不选同价位其他型号」。
+
+## 能做什么
+
+- **完整装机**：按预算、用途、分辨率推荐 CPU / 显卡 / 主板 / 内存 / SSD / 电源 / 散热 / 机箱八大件，含品牌系列对比。
+- **单点决策**：例如「9800X3D 值得买吗」「5070 Ti 和 9070 XT 选哪个」。
+- **配置单审查**：查兼容性、电源够不够、合计有没有算错、有没有坑。
+- **榜单查询**：性能榜与性价比榜，价格刷新后自动重排。
+- **风险披露**：对进入对比的每个型号联网检索已知问题，区分官方确认与社区反馈。
+
+## 安装
+
+把本仓库克隆为技能目录即可（目录名必须保持 `pc-build-advisor`）：
+
+```bash
+# WorkBuddy / CodeBuddy 用户级技能目录
+git clone https://github.com/rainginkleecc/pc-build-advisor.git \
+  ~/.workbuddy/skills/pc-build-advisor
+```
+
+Windows PowerShell：
+
+```powershell
+git clone https://github.com/rainginkleecc/pc-build-advisor.git `
+  "$env:USERPROFILE\.workbuddy\skills\pc-build-advisor"
+```
+
+项目级技能则克隆到 `<项目目录>/.workbuddy/skills/pc-build-advisor`。重启助手后即可通过自然语言触发，例如「8 千预算装一台 2K 游戏电脑」。
+
+更新技能：
+
+```bash
+cd ~/.workbuddy/skills/pc-build-advisor
+git pull
+```
+
+## 目录结构
+
+```
+SKILL.md                          技能主说明与铁律（工作流入口）
+assets/rankings-data.json         榜单数据源：性能分 + 价格 + 型号清单
+assets/build-report-template.md   配置单输出模板
+references/                       各部件选购指南、品牌指南、已知问题、核价协议
+  rankings.md                     自动生成的性能榜 / 性价比榜（勿手改）
+scripts/
+  update_rankings.py             改价后重排榜单
+  power_budget.py                峰值功耗与电源瓦数估算
+  validate_build.py              配置单逐项加总与预算校验
+```
+
+三个脚本只依赖 Python 3 标准库，无需安装第三方包。
+
+## 维护与刷新
+
+价格快照会过时，推荐前必须按 `references/web-research-protocol.md` 联网核价。刷新榜单：
+
+```bash
+python scripts/update_rankings.py \
+  --prices '{"9800x3d":2879,"9070xt":7400}' \
+  --price-date 2026-11-30
+```
+
+数据源中的 `price` 必须是纯数字（元，约数），脚本会写回数据源并重排 `references/rankings.md`。新增 / 下线型号、停产与发布规则见 `references/ranking-refresh-protocol.md`。
+
+欢迎提 Issue 反馈过时价格、错误参数或漏收型号；直接改数据并开 PR 也行。改完记得跑一次 `python scripts/update_rankings.py` 让榜单与数据源保持一致。
+
+## 免责声明
+
+价格、性能分与已知问题记录都是**带日期的快照估算**，不是实时行情或精确跑分。下单前请以京东自营 / 官方旗舰店当日页面为准；配置单仅为选购参考，不承担购买决策责任。
+
+## License
+
+[MIT](LICENSE) © 2026 rainginkleecc

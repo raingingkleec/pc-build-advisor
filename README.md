@@ -18,14 +18,14 @@
 
 ```bash
 # WorkBuddy / CodeBuddy 用户级技能目录
-git clone https://github.com/rainginkleecc/pc-build-advisor.git \
+git clone https://github.com/raingingkleec/pc-build-advisor.git \
   ~/.workbuddy/skills/pc-build-advisor
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/rainginkleecc/pc-build-advisor.git `
+git clone https://github.com/raingingkleec/pc-build-advisor.git `
   "$env:USERPROFILE\.workbuddy\skills\pc-build-advisor"
 ```
 
@@ -50,6 +50,8 @@ scripts/
   update_rankings.py             改价后重排榜单
   power_budget.py                峰值功耗与电源瓦数估算
   validate_build.py              配置单逐项加总与预算校验
+examples/                         实测配置单示例（6千入门 / 2万 / 10万外观顶配 / 50万服务器）
+  README.md                       示例索引与取舍摘要
 ```
 
 三个脚本只依赖 Python 3 标准库，无需安装第三方包。
@@ -74,4 +76,4 @@ python scripts/update_rankings.py \
 
 ## License
 
-[MIT](LICENSE) © 2026 rainginkleecc
+[MIT](LICENSE) © 2026 raingingkleec

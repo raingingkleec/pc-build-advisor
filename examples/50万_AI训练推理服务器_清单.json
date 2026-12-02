@@ -1,0 +1,16 @@
+{"items": [
+  {"name":"CPU","model":"AMD EPYC 9654 96核 散片 ×1（单路）","low":58000,"high":65000},
+  {"name":"显卡","model":"NVIDIA RTX PRO 6000D 84G 行货 ×2（京东自营约 8.3w/张）","low":150000,"high":166000},
+  {"name":"主板","model":"超微 Supermicro H13SSL-NT（SP5 单路、12 DIMM、10GbE）","low":8000,"high":9500},
+  {"name":"内存","model":"DDR5 ECC RDIMM 64G ×8 = 512G（海力士/三星 4800MHz）","low":48000,"high":56000},
+  {"name":"SSD-系统","model":"企业级 NVMe U.2 3.84TB ×2（三星 PM9A3 / 华为，RAID1）","low":9000,"high":12000},
+  {"name":"SSD-数据","model":"企业级 NVMe U.2 3.84TB ×4（数据盘 RAID10）","low":18000,"high":24000},
+  {"name":"电源","model":"超微 PWS-2K05A-1R 2000W 钛金热插拔 ×4（2+2 冗余）","low":15000,"high":18000},
+  {"name":"散热","model":"超微 4U SP5 主动散热器 + 服务器风扇模组","low":6000,"high":8000},
+  {"name":"机箱","model":"超微 AS-4125GS-TNRT 4U 8 卡 GPU 服务器准系统","low":55000,"high":58500},
+  {"name":"网卡","model":"双口 100GbE 网卡（Mellanox ConnectX-6 / 英特尔）","low":5000,"high":7000},
+  {"name":"风扇-进风","model":"台达 AK-12B 12cm 高风压 ×8（机箱前进风）","low":792,"high":1032},
+  {"name":"风扇-暴力","model":"台达 FFB0412VHN 4028 双滚珠 ×6（电源仓/冷排暴力排风）","low":600,"high":900},
+  {"name":"风扇-备用","model":"猫头鹰 NF-A12x25 ×2（维护/临时替换静音位）","low":470,"high":598},
+  {"name":"附件","model":"导轨+PDU+线缆+系统盘支架","low":5000,"high":8000}
+], "budget": 500000, "claimed_low": 378862, "claimed_high": 434530}

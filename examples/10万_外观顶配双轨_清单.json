@@ -1,0 +1,17 @@
+{"items": [
+  {"name":"CPU","model":"R9 9950X3D2 盒装","low":6100,"high":6400},
+  {"name":"显卡","model":"RTX 5090 D v2 24G 自营（七彩虹 iGame AD Advanced OC）","low":42999,"high":42999},
+  {"name":"主板","model":"华硕 ROG CROSSHAIR X870E HERO","low":4799,"high":4899},
+  {"name":"内存","model":"DDR5 6000 64G（32G×2）芝奇/金百达","low":6000,"high":7000},
+  {"name":"SSD","model":"4TB TLC NVMe（致态/铠侠/三星 990 PRO）","low":2500,"high":3000},
+  {"name":"电源","model":"鑫谷 昆仑 KE-1300P 1300W 白金 ATX3.1","low":1589,"high":1589},
+  {"name":"散热","model":"360 一体水冷带屏（备用，分体水方案下不计入）","low":500,"high":800},
+  {"name":"机箱","model":"华硕 PA602 全塔 E-ATX","low":1799,"high":1799},
+  {"name":"外观-霓虹线","model":"联力 Strimer 四代 24Pin+16-12 套装","low":889,"high":939},
+  {"name":"外观-定制线","model":"ZZJMOD 定制模组线套装（按电源型号定线序）","low":319,"high":362},
+  {"name":"外观-分体水","model":"Bykski/Barrow CPU+GPU 双冷头分体水套装（含 360 冷排×2、D5 泵、软管接头）","low":6000,"high":8000},
+  {"name":"外观-水箱流量计","model":"小水箱+流量计+止水阀","low":1000,"high":1500},
+  {"name":"外观-漏液险耗材","model":"漏液险+水冷液+密封圈耗材","low":300,"high":500},
+  {"name":"外观-风扇","model":"ARGB 静音风扇套装 8 把（海景房补风道）","low":600,"high":1000},
+  {"name":"外观-理线","model":"显卡支架+理线梳+扎带","low":200,"high":300}
+], "budget": 100000, "claimed_low": 75594, "claimed_high": 81087}
